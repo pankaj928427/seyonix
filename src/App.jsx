@@ -104,7 +104,6 @@ function Arrow({ external = false }) {
 }
 
 function App() {
-  const [contactSent, setContactSent] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [showResearch, setShowResearch] = useState(false)
 
@@ -220,10 +219,6 @@ function App() {
     })
   }
 
-  const handleSubmit = (event) => {
-    event.preventDefault()
-    setContactSent(true)
-  }
   if (showResearch) {
   return (
     <div className="research-page">
@@ -271,10 +266,9 @@ function App() {
                 a more measurable development workflow.
               </p>
 
-              <button className="research-link">
-                Read research
-                <Arrow external />
-              </button>
+              <span className="research-link research-link-disabled" aria-label="Research publication link not yet available">
+                Publication link coming soon
+              </span>
             </div>
 
             <div className="research-status">
@@ -299,10 +293,9 @@ function App() {
                 architectures and new approaches to intelligent systems.
               </p>
 
-              <button className="research-link">
-                Read research
-                <Arrow external />
-              </button>
+              <span className="research-link research-link-disabled" aria-label="Research publication link not yet available">
+                Publication link coming soon
+              </span>
             </div>
 
             <div className="research-status">
