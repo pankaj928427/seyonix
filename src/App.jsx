@@ -633,7 +633,7 @@ function App() {
                   <span>SEYONIX PRODUCT / 01</span>
                   <span className="spark-availability"><i /> AVAILABLE NOW</span>
                 </div>
-                <span className="eyebrow">ANDROID APP / VERSION 1.0.0</span>
+                <span className="eyebrow">ANDROID APP / VERSION 1.0.1</span>
                 <h2>Meet Spark.<br /><span>Learn by doing.</span></h2>
                 <p className="spark-description">
                   A coding-practice app designed to help students build consistency
@@ -646,12 +646,12 @@ function App() {
                 </div>
                 <div className="spark-actions">
                   <a className="spark-download-button"
-                    href="https://github.com/pankaj928427/seyonix/releases/download/v1.0.0/app-release.apk" download>
+                    href="https://github.com/pankaj928427/seyonix/releases/download/v1.0.1/app-release.apk" download>
                     <span className="spark-download-icon" aria-hidden="true">↓</span>
                     Download Spark APK <Arrow external />
                   </a>
                   <a className="spark-release-link"
-                    href="https://github.com/pankaj928427/seyonix/releases/tag/v1.0.0"
+                    href="https://github.com/pankaj928427/seyonix/releases/tag/v1.0.1"
                     target="_blank" rel="noreferrer">
                     View release details <Arrow external />
                   </a>
@@ -665,7 +665,7 @@ function App() {
                 <div className="spark-art-orbit spark-art-orbit-two" />
                 <div className="spark-art-orbit spark-art-orbit-three" />
                 <div className="spark-app-mark"><span>S</span><i className="spark-mark-glint" /></div>
-                <div className="spark-art-caption"><span>SPARK / ANDROID</span><span>V 1.0.0</span></div>
+                <div className="spark-art-caption"><span>SPARK / ANDROID</span><span>V 1.0.1</span></div>
               </div>
             </div>
           </div>
