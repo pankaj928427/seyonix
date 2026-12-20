@@ -370,6 +370,7 @@ function App() {
 <nav className="desktop-nav" aria-label="Primary navigation">
   <button onClick={() => scrollTo('services')}>Services</button>
   <button onClick={() => scrollTo('work')}>Work</button>
+  <button onClick={() => scrollTo('spark')}>Spark App</button>
   <button onClick={() => scrollTo('process')}>Process</button>
   <button onClick={() => scrollTo('about')}>About</button>
 </nav>
@@ -420,10 +421,20 @@ function App() {
   <button
     onClick={() => {
       setMobileMenuOpen(false)
-      scrollTo('process')
+      scrollTo('spark')
     }}
   >
     <span>03</span>
+    Spark App
+  </button>
+
+  <button
+    onClick={() => {
+      setMobileMenuOpen(false)
+      scrollTo('process')
+    }}
+  >
+    <span>04</span>
     Process
   </button>
 
@@ -433,7 +444,7 @@ function App() {
       scrollTo('about')
     }}
   >
-    <span>04</span>
+    <span>05</span>
     About
   </button>
 
@@ -610,6 +621,54 @@ function App() {
   </div>
 
 </div>
+          </div>
+        </section>
+
+        {/* SPARK APP */}
+        <section id="spark" className="section spark-section">
+          <div className="container">
+            <div className="spark-panel">
+              <div className="spark-copy">
+                <div className="spark-kicker">
+                  <span>SEYONIX PRODUCT / 01</span>
+                  <span className="spark-availability"><i /> AVAILABLE NOW</span>
+                </div>
+                <span className="eyebrow">ANDROID APP / VERSION 1.0.0</span>
+                <h2>Meet Spark.<br /><span>Learn by doing.</span></h2>
+                <p className="spark-description">
+                  A coding-practice app designed to help students build consistency
+                  through bite-sized questions, track progress, and explore
+                  programming and AI one step at a time.
+                </p>
+                <div className="spark-topics" aria-label="Available learning tracks">
+                  <span>C</span><span>C++</span><span>Python</span>
+                  <span>Web Technologies</span><span>AI &amp; AI Agents</span>
+                </div>
+                <div className="spark-actions">
+                  <a className="spark-download-button"
+                    href="https://github.com/pankaj928427/seyonix/releases/download/v1.0.0/app-release.apk" download>
+                    <span className="spark-download-icon" aria-hidden="true">↓</span>
+                    Download Spark APK <Arrow external />
+                  </a>
+                  <a className="spark-release-link"
+                    href="https://github.com/pankaj928427/seyonix/releases/tag/v1.0.0"
+                    target="_blank" rel="noreferrer">
+                    View release details <Arrow external />
+                  </a>
+                </div>
+                <p className="spark-install-note">
+                  Android APK · v1.0.0 · 11.1 MB. Your device may ask you to confirm
+                  installation after the download.
+                </p>
+              </div>
+              <div className="spark-art" aria-hidden="true">
+                <div className="spark-art-orbit spark-art-orbit-one" />
+                <div className="spark-art-orbit spark-art-orbit-two" />
+                <div className="spark-art-orbit spark-art-orbit-three" />
+                <div className="spark-app-mark"><span>S</span><i className="spark-mark-glint" /></div>
+                <div className="spark-art-caption"><span>SPARK / ANDROID</span><span>V 1.0.0</span></div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -1077,6 +1136,10 @@ function App() {
 
               <button onClick={() => scrollTo('work')}>
                 Work
+              </button>
+
+              <button onClick={() => scrollTo('spark')}>
+                Spark App
               </button>
 
               <button onClick={() => scrollTo('process')}>
