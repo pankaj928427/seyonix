@@ -657,7 +657,7 @@ function App() {
                   </a>
                 </div>
                 <p className="spark-install-note">
-                  Android APK · v1.0.0 · 11.1 MB. Your device may ask you to confirm installation after the download.
+                  Android APK · v1.0.1 · 11.1 MB. Existing v1.0.0 users must uninstall the previous app before installing this release. Sign in again after installation.
                 </p>
               </div>
               <div className="spark-art" aria-hidden="true">
