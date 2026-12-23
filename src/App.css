@@ -5861,7 +5861,9 @@ body {
 .spark-download-icon { font-size: 17px; line-height: 1; }
 .spark-release-link { color: #aaa9a1; font-family: var(--mono); font-size: 9px; letter-spacing: 0.04em; transition: color 0.2s ease; }
 .spark-release-link:hover { color: var(--accent); }
-.spark-install-note { max-width: 510px; margin: 18px 0 0; color: #65655f; font-size: 10px; line-height: 1.7; }
+.spark-store-note { max-width: 510px; margin: 16px 0 0; padding: 10px 12px; border-left: 2px solid rgba(215,255,79,0.55); background: rgba(215,255,79,0.045); color: #aaa99f; font-size: 11px; line-height: 1.65; }
+.spark-store-note strong { color: var(--accent); font-weight: 700; }
+.spark-install-note { max-width: 510px; margin: 12px 0 0; color: #77766f; font-size: 10px; line-height: 1.7; }
 .spark-art { position: relative; display: grid; min-height: 390px; place-items: center; overflow: hidden; isolation: isolate; }
 .spark-art::before {
   content: ''; position: absolute; z-index: -1; width: 78%; aspect-ratio: 1; border-radius: 50%;
