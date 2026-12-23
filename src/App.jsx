@@ -657,7 +657,7 @@ function App() {
                   </a>
                 </div>
                 <p className="spark-store-note">
-                  <strong>Google Play release coming soon.</strong> Until then, download the official Spark APK from this Seyonix website. Your browser or Android may show a security prompt because this is a direct APK download. Continue only when the file came from seyonix.vercel.app.
+                  <strong>Coming soon to Google Play.</strong> Until then, download Spark directly from this official Seyonix website. Android may show a security prompt for apps installed outside Play Store. Check that the download is from seyonix.vercel.app before proceeding.
                 </p>
                 <p className="spark-install-note">
                   Android APK · v1.0.1 · 11.1 MB. Existing v1.0.0 users must uninstall the previous app before installing this release. Sign in again after installation.
@@ -667,7 +667,9 @@ function App() {
                 <div className="spark-art-orbit spark-art-orbit-one" />
                 <div className="spark-art-orbit spark-art-orbit-two" />
                 <div className="spark-art-orbit spark-art-orbit-three" />
-                <div className="spark-app-mark"><span>S</span><i className="spark-mark-glint" /></div>
+                <div className="spark-app-mark">
+                  <img className="spark-app-logo" src="/spark-app-icon.webp" alt="Spark app icon" />
+                </div>
                 <div className="spark-art-caption"><span>SPARK / ANDROID</span><span>V 1.0.1</span></div>
               </div>
             </div>

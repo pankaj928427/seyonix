@@ -5861,8 +5861,8 @@ body {
 .spark-download-icon { font-size: 17px; line-height: 1; }
 .spark-release-link { color: #aaa9a1; font-family: var(--mono); font-size: 9px; letter-spacing: 0.04em; transition: color 0.2s ease; }
 .spark-release-link:hover { color: var(--accent); }
-.spark-store-note { max-width: 510px; margin: 16px 0 0; padding: 10px 12px; border-left: 2px solid rgba(215,255,79,0.55); background: rgba(215,255,79,0.045); color: #aaa99f; font-size: 11px; line-height: 1.65; }
-.spark-store-note strong { color: var(--accent); font-weight: 700; }
+.spark-store-note { max-width: 620px; margin: 18px 0 0; padding: 14px 16px; border-left: 3px solid rgba(215,255,79,0.78); background: rgba(215,255,79,0.055); color: #c0bfb7; font-size: 13px; line-height: 1.7; }
+.spark-store-note strong { color: var(--accent); font-size: 13px; font-weight: 750; }
 .spark-install-note { max-width: 510px; margin: 12px 0 0; color: #77766f; font-size: 10px; line-height: 1.7; }
 .spark-art { position: relative; display: grid; min-height: 390px; place-items: center; overflow: hidden; isolation: isolate; }
 .spark-art::before {
@@ -5875,12 +5875,10 @@ body {
 .spark-art-orbit-three { width: 390px; height: 390px; border-bottom-color: rgba(255,255,255,0.16); animation: spark-spin 34s linear infinite; }
 .spark-app-mark {
   position: relative; display: grid; width: 148px; height: 148px; place-items: center;
-  border: 1px solid rgba(215,255,79,0.5); border-radius: 38px;
-  background: linear-gradient(145deg, #1b2010, #0b0d08 72%);
-  box-shadow: 0 0 80px rgba(215,255,79,0.1), inset 0 1px 0 rgba(255,255,255,0.12); transform: rotate(-8deg);
+  overflow: hidden; border: 0; border-radius: 32px; background: transparent;
+  box-shadow: 0 0 80px rgba(215,255,79,0.14); transform: rotate(-8deg);
 }
-.spark-app-mark span { color: var(--accent); font-size: 98px; font-weight: 800; letter-spacing: -0.12em; line-height: 1; transform: translate(-5px,-4px) rotate(8deg); }
-.spark-mark-glint { position: absolute; top: 22px; right: 22px; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 16px rgba(255,255,255,0.9); }
+.spark-app-logo { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 .spark-art-caption {
   position: absolute; right: 3%; bottom: 5%; left: 3%; display: flex; justify-content: space-between;
   color: #696962; font-family: var(--mono); font-size: 8px; letter-spacing: 0.12em;
