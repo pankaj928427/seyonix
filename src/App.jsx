@@ -656,6 +656,9 @@ function App() {
                     View release details <Arrow external />
                   </a>
                 </div>
+                <p className="spark-store-note">
+                  <strong>Google Play release coming soon.</strong> Until then, download the official Spark APK from this Seyonix website. Your browser or Android may show a security prompt because this is a direct APK download. Continue only when the file came from seyonix.vercel.app.
+                </p>
                 <p className="spark-install-note">
                   Android APK · v1.0.1 · 11.1 MB. Existing v1.0.0 users must uninstall the previous app before installing this release. Sign in again after installation.
                 </p>
